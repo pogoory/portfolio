@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>아크릴 화가 포트폴리오</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- 모바일 메뉴 버튼 -->
+  <button class="menu-toggle" id="menuToggle" aria-label="메뉴 열기">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <div class="overlay" id="overlay"></div>
+
+  <!-- 좌측 사이드바 -->
+  <aside class="sidebar" id="sidebar">
+    <div class="profile-section">
+      <div class="profile-image-wrap">
+        <div class="profile-pattern"></div>
+        <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=200&h=200&fit=crop" alt="화가 프로필" class="profile-image">
+      </div>
+      <h1 class="profile-name">iNi</h1>
+      <p class="profile-contact">pogoory@gmail.com</p>
+    </div>
+
+    <nav class="main-nav">
+      <a href="#profile" class="nav-link">Profile</a>
+      <a href="#portfolio" class="nav-link active">Portfolio</a>
+      <a href="#award" class="nav-link">Award</a>
+      <ul class="sub-nav">
+        <li><a href="#" class="sub-link active" data-filter="all">전체</a></li>
+        <li><a href="#" class="sub-link" data-filter="landscape">풍경</a></li>
+        <li><a href="#" class="sub-link" data-filter="portrait">인물</a></li>
+        <li><a href="#" class="sub-link" data-filter="still-life">정물</a></li>
+        <li><a href="#" class="sub-link" data-filter="abstract">추상</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- 메인 콘텐츠 -->
+  <main class="main-content">
+    <section class="portfolio-section" id="portfolio">
+      <div class="portfolio-grid">
+        <article class="portfolio-card" data-category="landscape">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=400&h=280&fit=crop" alt="산과 호수">
+          </div>
+          <div class="card-footer">
+            <span class="card-category">풍경 화</span>
+            <span class="card-title">산과 호수 시리즈</span>
+          </div>
+        </article>
+        <article class="portfolio-card" data-category="portrait">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?w=400&h=280&fit=crop" alt="인물 스케치">
+          </div>
+          <div class="card-footer">
+            <span class="card-category">인물 화</span>
+            <span class="card-title">실루엣 시리즈</span>
+          </div>
+        </article>
+        <article class="portfolio-card" data-category="still-life">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400&h=280&fit=crop" alt="꽃과 유리">
+          </div>
+          <div class="card-footer">
+            <span class="card-category">정물 화</span>
+            <span class="card-title">꽃과 유리 정물</span>
+          </div>
+        </article>
+        <article class="portfolio-card" data-category="abstract">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=400&h=280&fit=crop" alt="추상 표현">
+          </div>
+          <div class="card-footer">
+            <span class="card-category">추상 화</span>
+            <span class="card-title">색채 실험 프로젝트</span>
+          </div>
+        </article>
+        <article class="portfolio-card" data-category="landscape">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=400&h=280&fit=crop" alt="바다 풍경">
+          </div>
+          <div class="card-footer">
+            <span class="card-category">풍경 화</span>
+            <span class="card-title">바다 at dusk</span>
+          </div>
+        </article>
+        <article class="portfolio-card" data-category="still-life">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=280&fit=crop" alt="커피와 책">
+          </div>
+          <div class="card-footer">
+            <span class="card-category">정물 화</span>
+            <span class="card-title">아침의 정물</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- 이미지 팝업 -->
+  <div class="image-popup" id="imagePopup" aria-hidden="true">
+    <div class="image-popup-overlay" id="imagePopupOverlay"></div>
+    <div class="image-popup-content">
+      <button class="image-popup-nav image-popup-prev" id="imagePopupPrev" type="button" aria-label="이전 작품">&lsaquo;</button>
+      <button class="image-popup-nav image-popup-next" id="imagePopupNext" type="button" aria-label="다음 작품">&rsaquo;</button>
+      <button class="image-popup-close" id="imagePopupClose" type="button" aria-label="닫기">&times;</button>
+      <img src="" alt="" class="image-popup-img" id="imagePopupImg">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
